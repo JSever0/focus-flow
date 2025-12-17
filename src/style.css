@@ -1,0 +1,179 @@
+:root {
+  color-scheme: dark light;
+
+  /* Paleta profissional (estilo SaaS) */
+  --bg-dark: #020617;
+  --bg-light: #ffffff;
+  --card-dark: #111827;
+  --card-light: #ffffff;
+
+  --primary: #6366f1;   /* Indigo */
+  --primary-hover: #4f46e5;
+
+  --danger: #ef4444;
+  --text-dark: #e5e7eb;
+  --text-light: #111827;
+  --muted-dark: #9ca3af;
+  --muted-light: #6b7280;
+
+  --success: #22c55e;
+}
+
+/* Tema escuro (padrão) */
+body.dark {
+  background: radial-gradient(circle at top, #101a34, #050812);
+  color: var(--text-dark);
+  min-height: 100vh; /* OBRIGATÓRIO: Faz o fundo ir até o rodapé */
+}
+
+/* Tema claro */
+body.light {
+  background: #F3E8FF;
+  color: #1F2937;
+}
+
+
+button, input {
+  font-family: inherit;
+}
+
+/* 🚨 efeito shake ao excluir */
+.shake {
+  animation: shakeAnim 0.3s ease-in-out;
+}
+
+@keyframes shakeAnim {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-4px); }
+  100% { transform: translateX(0); }
+}
+
+/* 🧩 Cards no tema claro */
+body.light .task-item {
+  background: #FFFFFF;
+  border: 1px solid #EDE9FE; /* leve roxo */
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.05);
+}
+
+
+/* Hover claro */
+body.light .task-item:hover {
+  background: #f9fafb;
+}
+
+
+body.light .filters button {
+  background: #EDE9FE;
+  color: #4C1D95;
+}
+
+body.light .filters button.active {
+  background: #8B5CF6;
+  color: #FFFFFF;
+}
+
+/* Botão "Adicionar" no tema claro - igual aos filtros */
+body.light .task-form button {
+  background: #EDE9FE;
+  color: #4C1D95;
+  border: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+body.light .task-form button:hover {
+  background: #DDD6FE;
+}
+
+body.light .task-form button:active {
+  transform: scale(0.97);
+}
+
+/* Se quiser que ele fique igual quando ativo */
+body.light .task-form button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.25);
+}
+
+/* Input de texto no tema claro */
+body.light .task-form input {
+  background: #F9FAFB;       /* cinza quase branco */
+  border: 1px solid #D1D5DB; /* borda suave */
+  color: #1F2937;             /* texto escuro */
+}
+
+/* Placeholder mais suave */
+body.light .task-form input::placeholder {
+  color: #242a37; /* cinza médio */
+}
+
+
+/* Checkbox no tema claro */
+body.light .checkmark {
+  border-color: #d1d5db;
+  background: #ffffff;
+}
+
+/* Checkbox marcado (tema claro) */
+body.light .checkbox input:checked + .checkmark {
+  background: linear-gradient(145deg, #7C3AED, #8B5CF6);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+}
+
+
+/* Texto da tarefa - tema claro */
+body.light span {
+  color: #111827;
+}
+
+/* Texto concluído - claro */
+body.light span.done {
+  color: #6b7280;
+}
+
+/* Input de edição - claro */
+body.light .edit-input {
+  background: #F9FAFB;
+  border: 1px solid #D1D5DB;
+  color: #1F2937;
+}
+
+/* Botão deletar - claro */
+body.light .delete {
+  color: #ef4444;
+}
+
+/* Mensagem vazia (Nenhuma tarefa) */
+body.light .empty {
+  color: #6b7280;
+}
+
+/* Ajustes do card para temas */
+body.light .app {
+  body.light .app {
+  background: #FFFFFF;
+  color: #1F2937;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+}
+
+
+body.dark .app {
+  background: var(--card-dark);
+  color: var(--text-dark);
+}
+
+/* Botão do tema */
+body.light .theme-toggle {
+  background: #EDE9FE;
+  color: #4C1D95;
+  border: 1px solid #C4B5FD;
+}
+
+
+body.dark .theme-toggle {
+  background: rgba(99, 102, 241, 0.15);
+  color: #c7d2fe;
+}
+
